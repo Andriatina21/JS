@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script language=Javascript src="js/Ea.js" defer></script>
+    <link rel="stylesheet" href="style/style3.css">
+    <title>Circuit éléctrique</title>
+</head>
+
+<body>
+   <!-- <div class="background">
+        <img src="img/SPFONT1.jpg" alt="">
+    </div>-->
+    <nav class="navbar">
+        <ul>
+            <div class="ligne">
+                <li><a href="SECOND-DEGRE.html">EQUATION SECONDE DEGRE</a></li>
+                
+                <li><a href="EA.html">ELECTRICITE</a></li>
+                <li><a href="super.html">COUCHE SUPERPOSITION</a></li>
+            </div>
+        </ul>
+    </nav>
+    <h1> <u> Voici le shema que nous alons étudier:</u></h1>
+    <div><img id="img" src="big.png" style="margin-left: 20%;" width="700px" height="400px"> </div>
+
+    <h2>Saisir des valeurs dans les cases vide pour effectuer le calcul.</h2></br>
+    <div class="valeur">
+        <label for="R1">R1 =</label> <input type="text" size="3" id="r1">Ω;
+        <label for="R2">R2 =</label> <input type="text" size="3" id="r2">Ω;
+        <label for="R3">R3 =</label> <input type="text" size="3" id="r3">Ω;
+        <label for="R4">R4 =</label> <input type="text" size="3" id="r4">Ω;
+        <label for="E">E =</label> <input type="text" size="3" id="E">V</br>
+    </div>
+    <div class="boutton"><input type="submit" id="button" value="calculer" onclick="myfunction()"><br /></div>
+    <div class="contener">
+        <div class="reponse">
+            <span> U<sub>1</sub> = <input type="text" size="3" id="u1" value="" min="0" onfocus="this.blur()"> V;
+                <span>U<sub>2</sub> = <input type="text" size="3" id="u2" value="" min="0" onfocus="this.blur()">V 
+                    <span> I<sub>1</sub> = <input type="text" size="3" id="I1" min="0" onfocus="this.blur()">A; <br>
+                        <span> I<sub>2</sub> = <input type="text" size="3" id="I2" min="0" onfocus="this.blur()">A; 
+                            <span> I<sub>3</sub> = <input type="text" size="3" id="I3" min="0" onfocus="this.blur()">A; 
+                                <span> I<sub>4</sub> = <input type="text" size="3" id="I4" min="0">A; </span>
+
+        </div>
+
+    </div>
+    <div class="imagecount">
+        <div class="retour">
+            <a href="ACCEUIL.html"> <img src="img/icons8-accueil-24.png" alt="" id="image"> </a>
+        </div>
+    </div>
+
+</body>
+
+</html>
